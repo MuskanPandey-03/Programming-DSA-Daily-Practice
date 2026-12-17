@@ -55,6 +55,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Math
 |  |
@@ -143,6 +144,7 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
