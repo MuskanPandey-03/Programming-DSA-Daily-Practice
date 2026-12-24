@@ -52,6 +52,7 @@
 | [0035-search-insert-position](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0075-sort-colors) |
 | [0334-increasing-triplet-subsequence](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0605-can-place-flowers](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0605-can-place-flowers) |
 | [1480-running-sum-of-1d-array](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -136,6 +137,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0334-increasing-triplet-subsequence) |
+| [0605-can-place-flowers](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0605-can-place-flowers) |
 ## Prefix Sum
 |  |
 | ------- |
