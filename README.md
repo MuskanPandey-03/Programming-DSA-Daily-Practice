@@ -51,6 +51,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0075-sort-colors) |
+| [0334-increasing-triplet-subsequence](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0334-increasing-triplet-subsequence) |
 | [1480-running-sum-of-1d-array](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0011-container-with-most-water) |
+| [0334-increasing-triplet-subsequence](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0334-increasing-triplet-subsequence) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -151,4 +153,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/MuskanPandey-03/Programming-DSA-Daily-Practice/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
